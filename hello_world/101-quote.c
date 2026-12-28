@@ -1,7 +1,8 @@
 #include <unistd.h>
 /**
-main - Entry point
-Return: Always 1 (Error/Status)
+* main - Entry point
+*
+* Return: Always 1 (Error/Status)
 */
 int main(void)
 {
